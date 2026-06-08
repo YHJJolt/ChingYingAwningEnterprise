@@ -1,66 +1,38 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+'use client'
+
+import { useState } from 'react'
+import type { Lang } from '@/lib/translations'
+import Background from '@/components/Background'
+import Navbar from '@/components/Navbar'
+import Hero from '@/components/Hero'
+import Services from '@/components/Services'
+import About from '@/components/About'
+import Gallery from '@/components/Gallery'
+import ColorOptions from '@/components/ColorOptions'
+import Contact from '@/components/Contact'
+import Footer from '@/components/Footer'
+import WhatsAppButton from '@/components/WhatsAppButton'
+
+export type Theme = 'light' | 'dark'
 
 export default function Home() {
+  const [lang, setLang] = useState<Lang>('en')
+  const [theme, setTheme] = useState<Theme>('light')
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+    <>
+      <Background theme={theme} />
+      <div className="relative" style={{ zIndex: 1 }}>
+        <Navbar lang={lang} setLang={setLang} theme={theme} setTheme={setTheme} />
+        <Hero lang={lang} theme={theme} />
+        <Services lang={lang} theme={theme} />
+        <About lang={lang} theme={theme} />
+        <Gallery lang={lang} theme={theme} />
+        <ColorOptions lang={lang} theme={theme} />
+        <Contact lang={lang} theme={theme} />
+        <Footer lang={lang} theme={theme} />
+        <WhatsAppButton lang={lang} />
+      </div>
+    </>
+  )
 }

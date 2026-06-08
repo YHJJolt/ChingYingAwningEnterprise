@@ -1,0 +1,216 @@
+export type Lang = 'en' | 'zh'
+
+const translations = {
+  en: {
+    nav: {
+      home: 'Home',
+      services: 'Services',
+      about: 'About Us',
+      gallery: 'Gallery',
+      contact: 'Contact',
+    },
+    hero: {
+      badge: "Penang's Trusted Awning Specialists",
+      line1: 'Quality Awning &',
+      line2: 'Roofing Solutions',
+      subtitle:
+        'Professional installation for homes, apartments, factories, and warehouses across Penang.',
+      ctaQuote: 'Get Free Quote',
+      ctaWA: 'WhatsApp Us for a Free Quote',
+    },
+    services: {
+      heading: 'Our Services',
+      subheading: 'Comprehensive awning, roofing, and metal work solutions',
+      list: [
+        {
+          icon: 'tent',
+          title: 'Awning Works',
+          desc: 'Custom-fitted awnings for residential and commercial properties.',
+        },
+        {
+          icon: 'building',
+          title: 'Roof Works',
+          desc: 'Durable roofing for homes, apartments, factories, and warehouses.',
+        },
+        {
+          icon: 'hammer',
+          title: 'Metal Works',
+          desc: 'Precision metal fabrication and structural steelwork.',
+        },
+        {
+          icon: 'flame',
+          title: 'Welding',
+          desc: 'Expert welding services for iron and steel structures.',
+        },
+        {
+          icon: 'door',
+          title: 'Aluminium Gates',
+          desc: 'Elegant and secure aluminium gate design and installation.',
+        },
+        {
+          icon: 'factory',
+          title: 'Industrial Projects',
+          desc: 'End-to-end solutions for factories and large-scale facilities.',
+        },
+      ],
+    },
+    about: {
+      heading: 'About Us',
+      subheading: 'Your trusted partner in Penang',
+      p1: 'Ching Ying Awning Enterprise is a Penang-based specialist in awning and roofing works. Operating from Ayer Itam, we serve residential homes, apartments, factories, and warehouses across Pulau Pinang.',
+      p2: 'Our team delivers end-to-end service — from design to installation — with a focus on quality materials, safe workmanship, and lasting results.',
+      stat1: 'Years Experience',
+      stat2: 'Projects Completed',
+      stat3: 'Happy Clients',
+      features: [
+        'Residential & Commercial',
+        'Factory & Warehouse',
+        'Custom Design',
+        'Quality Materials',
+        'Professional Team',
+        'Competitive Pricing',
+      ],
+    },
+    gallery: {
+      heading: 'Our Work',
+      subheading: 'A selection of our completed projects',
+      uploadNote: 'Photos coming soon — check back later',
+      items: [
+        'Residential Awning',
+        'Commercial Roofing',
+        'Metal Gate',
+        'Factory Awning',
+        'Welding Works',
+        'Warehouse Roof',
+      ],
+    },
+    contact: {
+      heading: 'Get In Touch',
+      subheading: 'Reach us for a free consultation and quote',
+      address: 'Address',
+      phone: 'Phone / WhatsApp',
+      hours: 'Operating Hours',
+      hoursVal: 'Mon – Sat: 8:00 AM – 6:00 PM',
+      addressVal: '88H, Jalan Kampung Pisang, Ayer Itam, 11500 Pulau Pinang, Malaysia',
+      phoneVal: '012-601 0705',
+      ctaWA: 'Chat on WhatsApp',
+      name: 'Your Name',
+      message: 'Your Message',
+      send: 'Send via WhatsApp',
+      messagePlaceholder: 'Describe your project or enquiry...',
+    },
+    footer: {
+      rights: 'All rights reserved.',
+      tagline: 'Quality awning and roofing solutions in Penang, Malaysia.',
+      quickLinks: 'Quick Links',
+      contactUs: 'Contact',
+    },
+  },
+
+  zh: {
+    nav: {
+      home: '首页',
+      services: '服务项目',
+      about: '关于我们',
+      gallery: '案例展示',
+      contact: '联系我们',
+    },
+    hero: {
+      badge: '槟城专业遮阳棚服务商',
+      line1: '优质遮阳棚与',
+      line2: '屋顶工程',
+      subtitle: '为槟城住宅、公寓、工厂和仓库提供专业安装服务。',
+      ctaQuote: '免费咨询',
+      ctaWA: 'WhatsApp 免费咨询',
+    },
+    services: {
+      heading: '服务项目',
+      subheading: '全面的遮阳棚、屋顶及金属工程解决方案',
+      list: [
+        {
+          icon: 'tent',
+          title: '遮阳棚工程',
+          desc: '为住宅及商业物业定制安装遮阳棚。',
+        },
+        {
+          icon: 'building',
+          title: '屋顶工程',
+          desc: '为住宅、公寓、工厂和仓库提供耐用屋顶。',
+        },
+        {
+          icon: 'hammer',
+          title: '金属加工',
+          desc: '精密金属制造与结构钢铁工程。',
+        },
+        {
+          icon: 'flame',
+          title: '烧铁焊接',
+          desc: '专业铁材与钢材焊接服务。',
+        },
+        {
+          icon: 'door',
+          title: '铝合金大门',
+          desc: '优雅坚固的铝合金大门设计与安装。',
+        },
+        {
+          icon: 'factory',
+          title: '工业项目',
+          desc: '为工厂和大型设施提供一站式解决方案。',
+        },
+      ],
+    },
+    about: {
+      heading: '关于我们',
+      subheading: '您在槟城值得信赖的合作伙伴',
+      p1: '菁颖遮阳棚企业是槟城专业的遮阳棚与屋顶工程服务商，总部位于亚依淡，服务范围覆盖槟岛各类住宅、公寓、工厂和仓库。',
+      p2: '我们的团队提供从设计到安装的全程服务，注重优质材料、安全施工和持久成果。',
+      stat1: '年经验',
+      stat2: '完成项目',
+      stat3: '满意客户',
+      features: [
+        '住宅与商业',
+        '工厂与仓库',
+        '定制设计',
+        '优质材料',
+        '专业团队',
+        '价格合理',
+      ],
+    },
+    gallery: {
+      heading: '案例展示',
+      subheading: '部分已完成项目展示',
+      uploadNote: '照片即将更新，敬请期待',
+      items: [
+        '住宅遮阳棚',
+        '商业屋顶',
+        '金属大门',
+        '工厂遮阳棚',
+        '焊接工程',
+        '仓库屋顶',
+      ],
+    },
+    contact: {
+      heading: '联系我们',
+      subheading: '欢迎联系我们获取免费咨询与报价',
+      address: '地址',
+      phone: '电话 / WhatsApp',
+      hours: '营业时间',
+      hoursVal: '周一至周六：上午 8:00 – 下午 6:00',
+      addressVal: '88H, Jalan Kampung Pisang, Ayer Itam, 11500 槟城, 马来西亚',
+      phoneVal: '012-601 0705',
+      ctaWA: 'WhatsApp 立即联系',
+      name: '您的姓名',
+      message: '您的留言',
+      send: '通过 WhatsApp 发送',
+      messagePlaceholder: '请描述您的项目或咨询内容……',
+    },
+    footer: {
+      rights: '版权所有。',
+      tagline: '马来西亚槟城专业遮阳棚与屋顶工程。',
+      quickLinks: '快速链接',
+      contactUs: '联系方式',
+    },
+  },
+} as const
+
+export default translations
